@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercearia do Robinho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Mercearia do Robinho</div>
+            <ul class="menu">
+                <li><a href="#apresentacao">Sobre Nós</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#tabela">Horários</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="apresentacao" class="apresentacao-section">
+        <div class="apresentacao-conteudo">
+            <div class="texto-intro">
+                <h1>A História da Nossa Família</h1>
+                <p>Bem-vindo à Mercearia do Robinho! Nascemos em um dos momentos mais difíceis, durante a pandemia, há exatos 5 anos. O que era uma forma de sustentar a família virou um ponto de confiança no bairro.</p>
+                <p>Com trabalho duro, fomos crescendo, mas sem perder a essência. Agradecemos a todos: familiares, fornecedores e, principalmente, <strong>vocês, clientes</strong>. Nosso compromisso é melhorar a cada dia para atendê-los sempre bem!</p>
+            </div>
+            <div class="imagem-intro">
+                <img src="https://i.ibb.co/p8RmBpw/familia-intro-png.png">
+            </div>
+        </div>
+    </section>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Accordion Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Accordion Verde e Branco</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+<style>
+        :root {
+            --verde-escuro: #2E7D32;
+            --verde-medio: #4CAF50;
+        }
+
+        #accordionProdutos {
+            --bs-accordion-bg: #ffffff;                 
+            --bs-accordion-color: var(--verde-escuro);      
+            --bs-accordion-border-color: var(--verde-escuro);  
+            
+            --bs-accordion-btn-bg: var(--verde-medio);    
+            --bs-accordion-btn-color: #ffffff;              
+       
+            --bs-accordion-active-bg: var(--verde-escuro); 
+            --bs-accordion-active-color: #ffffff;             
+         
+            --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(76, 175, 80, 0.4);
+        }
+
+        .accordion-button::after {
+            filter: brightness(0) invert(1);
+        }
+
+        .texto-destaque {
+            color: var(--verde-escuro); 
+        }
+        
+        body {
+            background-color: #f4fff7; 
+        }
+    </style>
+</head>
+<body>
+
+    <section id="produtos" class="container mt-5">
+        <h2 class="texto-destaque">Os Itens Mais Buscados Aqui</h2>
+        <p class="texto-destaque fw-semibold">Preparamos uma lista dos produtos que não podem faltar na mesa dos nossos clientes:</p>
+
+        <div class="accordion" id="accordionProdutos">
+            
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        1. Café da Manhã
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionProdutos">
+                    <div class="accordion-body">
+                        <strong>Pães de doce, leite integral, café em pó e bandejas de mussarela e presunto.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        2. Bebidas
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionProdutos">
+                    <div class="accordion-body">
+                        Refrigerante, Suco, Toddynho, entre outros.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        3. Hortifruti
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionProdutos">
+                    <div class="accordion-body">
+                        Diversidade de frutas e legumes.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFour">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        4. Muito procurado pelas crianças
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionProdutos">
+                    <div class="accordion-body">
+                        Snacks, brinquedos e setor de bomboniere completo.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFive">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                        5. Freezer de congelados
+                    </button>
+                </h2>
+                <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionProdutos">
+                    <div class="accordion-body">
+                        Diversidade de pacotes, linguiças, salsichas, aipim descascado, entre outros.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+    <section id="tabela" class="tabela-section">
+        <h2>Nosso Horário de Funcionamento</h2>
+        <div class="tabela-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dias da Semana</th>
+                        <th>Horário de Abertura</th>
+                        <th>Horário de Fechamento</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Segunda a Sexta-feira (Com pausa)</td>
+                        <td>08:00 ás 13:00</td>
+                        <td>15:00 ás 20:00</td>
+                    </tr>
+                    <tr>
+                        <td>Sábados (Sem pausa) </td>
+                        <td>08:00</td>
+                        <td>20:00</td>
+                    </tr>
+                    <tr>
+                        <td>Domingos e Feriados</td>
+                        <td>08:00</td>
+                        <td>13:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="galeria" class="galeria-section">
+        <div class="galeria-container">
+        </div>
+    </section>
+
+    <section id="video" class="video-section">
+        <div class="video-container">
+            <figure>
+                <video id="video-mercearia" controls width="100%">
+                    <source src="video-mercearia/video-intro.mp4" type="video/mp4">
+                    Seu navegador não suporta o elemento de vídeo.
+                </video>
+                
+                <figcaption>Um pequeno tour pelo nosso espaço.<br>
+                    (Imagens fictícias para fins de demonstração)
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section id="contato" class="contato-section">
+        <h2>Fale com o Robinho</h2>
+        <p>Tem alguma sugestão, dúvida ou quer encomendar algo?</p>
+
+        <form action="#" method="POST" class="form-contato">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome..." required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="Seu e-mail..." required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+
+            <button type="submit" class="btn-submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Mercearia do Robinho. Todos os direitos reservados. | Contato: (27) 99852-6139 | Vila Velha, ES</p>
+    </footer>
+</body>
+</html>
