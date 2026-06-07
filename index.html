@@ -86,6 +86,57 @@
         body {
             background-color: #f4fff7; 
         }
+
+        .input-filtro {
+        width: 100%;
+        max-width: 600px;
+        padding: 12px;
+        margin: 20px auto 0;
+        display: block;
+        border: 2px solid var(--verde-escuro);
+        border-radius: 5px;
+        font-size: 16px;
+        background-color: var(--branco);
+        color: var(--preto);
+}
+
+/* --- Botão do Tema --- */
+       .btn-tema {
+        background-color: var(--branco);
+        color: var(--verde-escuro);
+        border: none;
+        padding: 8px 15px;
+        border-radius: 20px;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 14px;
+        transition: background 0.3s;
+}
+
+       .btn-tema:hover {
+       background-color: var(--verde-claro);
+}
+
+/* --- Variáveis do Modo Escuro --- */
+       body.dark-mode {
+    /* Mudamos as cores principais para tons escuros */
+      --branco: #121212;        /* Fundo escuro */
+      --preto: #ffffff;         /* Texto claro */
+      --verde-claro: #1e1e1e;   /* Fundo das caixas e tabelas */
+      --verde-escuro: #4CAF50;  /* Verde mais vibrante para contraste */
+      --verde-medio: #2E7D32;
+      --cinza-borda: #333333;
+}
+
+/* Ajustes finos para o Modo Escuro nas tabelas e form */
+     body.dark-mode tbody tr:nth-child(even) {
+     background-color: #1a1a1a;
+}
+    body.dark-mode input, 
+    body.dark-mode textarea {
+    background-color: #222;
+    color: #fff;
+}
     </style>
 </head>
 <body>
