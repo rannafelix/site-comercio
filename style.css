@@ -294,3 +294,35 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+/* --- Fix para texto no Modo Escuro --- */
+/* Targeta especificamente o texto dentro de parágrafos (.dark-mode p) */
+body.dark-mode p {
+    color: #f1f1f1 !important; /* Um cinza-claro para boa leitura */
+}
+
+/* Garante que as labels do formulário de contato também fiquem legíveis */
+body.dark-mode label {
+    color: #f1f1f1 !important;
+}
+
+/* Garante que os itens da lista também fiquem legíveis */
+body.dark-mode li {
+    color: #f1f1f1 !important;
+}
+
+/* Garante que o texto dentro da tabela também mude */
+body.dark-mode td {
+    color: #f1f1f1 !important;
+}
+
+/* Garante que o texto do rodapé mude */
+body.dark-mode footer p {
+    color: #f1f1f1 !important;
+}
+
+/* Manter o verde da marca para o cabeçalho, que ficou legal na sua imagem */
+body.dark-mode h1,
+body.dark-mode h2 {
+    color: #4CAF50; /* O verde de destaque que o user gosta */
+}
