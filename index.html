@@ -232,5 +232,48 @@
     <footer>
         <p>&copy; 2026 Mercearia do Robinho. Todos os direitos reservados. | Contato: (27) 99852-6139 | Vila Velha, ES</p>
     </footer>
+
+    <script>
+        /* =========================================
+           1. FUNCIONALIDADE: MODO CLARO / ESCURO
+           ========================================= */
+        // Pega o botão lá do HTML
+        const btnTema = document.getElementById('btn-tema');
+        
+   
+            btnTema.addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            
+            if (document.body.classList.contains('dark-mode')) {
+                btnTema.textContent = '☀️ Claro';
+            } else {
+                btnTema.textContent = '🌙 Escuro';
+            }
+        });
+            /* =========================================
+            2. FUNCIONALIDADE: FILTRO DE PRODUTOS
+            ========================================= */
+        const inputFiltro = document.getElementById('filtro-produtos');
+        const itensLista = document.querySelectorAll('.lista-produtos li');
+
+        // Sempre que o usuário digitar algo na barra, roda essa função
+        inputFiltro.addEventListener('input', function(evento) {
+            // Pega o texto digitado e converte para letra minúscula
+            const textoBuscado = evento.target.value.toLowerCase();
+
+            // Passa por cada item da lista
+            itensLista.forEach(function(item) {
+                // Pega o texto do produto
+                const textoProduto = item.textContent.toLowerCase();
+
+                if (textoProduto.includes(textoBuscado)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body> </html>
 </body>
 </html>
