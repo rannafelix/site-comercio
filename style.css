@@ -359,3 +359,31 @@ body.dark-mode h1,
 body.dark-mode h2 {
     color: #4CAF50; /* O verde de destaque que você gosta */
 }
+
+/* =========================================
+   RESPONSIVIDADE (Celulares e Tablets)
+   ========================================= */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column; /* Empilha a logo, o menu e o botão */
+        text-align: center;     /* Centraliza tudo */
+        gap: 15px;              /* Dá um espaço legal entre eles */
+        padding: 10px;
+    }
+
+    .logo {
+        font-size: 28px;        /* Ajusta o tamanho da fonte da logo */
+        margin-bottom: 5px;
+    }
+
+    .menu {
+        justify-content: center; /* Centraliza os links do menu */
+        gap: 12px;               /* Espaçamento entre as palavras */
+    }
+
+    .btn-tema {
+        width: 100%;             /* O botão ocupa mais espaço horizontal */
+        max-width: 200px;        /* Mas não passa de 200px para não ficar gigante */
+        margin-top: 10px;
+    }
+}
